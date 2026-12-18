@@ -1318,3 +1318,20 @@ main{margin-left:var(--sidebar-w);margin-right:var(--toc-w);padding:64px 80px 14
   .cai-swatches{grid-template-columns:repeat(2,minmax(0,1fr));}
   .cai-figure{padding:18px;}
 }
+
+/* ---------- Animations page ---------- */
+.anim-grid{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:24px;margin-top:22px;max-width:1100px;}
+.anim-card{margin:0;border:1px solid var(--line);border-radius:16px;background:#fff;overflow:hidden;}
+.anim-frame{position:relative;aspect-ratio:16/9;background:#F5F5F4;border-bottom:1px solid var(--line);}
+.anim-frame iframe{position:absolute;inset:0;width:100%;height:100%;border:0;display:block;}
+.anim-cap{display:flex;align-items:flex-start;justify-content:space-between;gap:12px;padding:14px 16px;}
+.anim-name{font-size:14px;font-weight:600;color:var(--navy);line-height:1.35;}
+.anim-name small{display:block;margin-top:3px;font-size:12px;font-weight:400;color:var(--muted);}
+.anim-actions{display:flex;gap:14px;flex-shrink:0;}
+.anim-actions a{display:inline-flex;align-items:center;gap:4px;font-size:13px;font-weight:600;color:var(--violet);}
+.anim-actions a:hover{text-decoration:underline;}
+@media (max-width:900px){.anim-grid{grid-template-columns:1fr;}}
+/* Mobile cards are drawn for a 576 x 324 viewport: render them at that size and scale the
+   whole frame down to the card (main.js sets --s), so nothing is cropped on narrow cards. */
+.anim-frame--fixed{overflow:hidden;}
+.anim-frame--fixed iframe{right:auto;bottom:auto;width:576px;height:324px;transform-origin:0 0;transform:scale(var(--s,1));}

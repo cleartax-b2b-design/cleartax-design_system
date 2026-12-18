@@ -4,7 +4,7 @@
    lightbox are all hand-rolled so the page works from a plain file:// open. */
 
 const ROUTES = [
-  'overview', 'brand-overview', 'logo', 'color', 'typography', 'spacing', 'shadows', 'layout', 'icons', 'illustrations', 'pattern', 'components',
+  'overview', 'brand-overview', 'logo', 'color', 'typography', 'spacing', 'shadows', 'layout', 'icons', 'illustrations', 'pattern', 'animations', 'components',
   'motion', 'accessibility',
   'tokens', 'tokens-primitives', 'tokens-semantics', 'tokens-typography',
   'tokens-spacing', 'tokens-border', 'tokens-layout',
@@ -49,6 +49,32 @@ function showView(slug) {
     applyDevice(on ? on.dataset.device : 'desktop');
   }
   if (slug === 'motion') safe(initEaseDemos, 'initEaseDemos');
+  syncAnimationFrames(slug === 'animations');
+}
+
+/* Animations page: the GSAP demos only load while the page is open, and are
+   unloaded when you leave, so six looping timelines never run in the background. */
+function initAnimScale() {
+  const frames = document.querySelectorAll('.anim-frame--fixed');
+  if (!frames.length) return;
+  const fit = (el) => el.style.setProperty('--s', (el.clientWidth / (+el.dataset.w || 576)).toFixed(4));
+  if ('ResizeObserver' in window) {
+    const ro = new ResizeObserver((entries) => entries.forEach((e) => fit(e.target)));
+    frames.forEach((el) => ro.observe(el));
+  } else {
+    frames.forEach(fit);
+    window.addEventListener('resize', () => frames.forEach(fit));
+  }
+}
+
+function syncAnimationFrames(on) {
+  document.querySelectorAll('#view-animations iframe[data-src]').forEach((f) => {
+    // Frames in a hidden Desktop/Mobile tab stay unloaded until that tab is chosen.
+    const want = on && !f.closest('.type-tabpane[hidden]');
+    const src = f.getAttribute('src');
+    if (want && src !== f.dataset.src) f.setAttribute('src', f.dataset.src);
+    if (!want && src && src !== 'about:blank') f.setAttribute('src', 'about:blank');
+  });
 }
 
 function currentRoute() {
@@ -221,6 +247,7 @@ function initNavSearch() {
     icons: 'iconography symbol glyph stroke pictogram',
     illustrations: 'illustration isometric drawing style',
     pattern: 'patterns dots grid background texture',
+    animations: 'animation gsap css motion loop video max itc clarity ai accounts payable ap product',
     tokens: 'token variables css scss json export',
     'tokens-primitives': 'primitive ramp raw palette hex',
     'tokens-semantics': 'semantic alias role surface content border',
@@ -698,6 +725,7 @@ document.addEventListener('DOMContentLoaded', () => {
   safe(initIconDownload, 'initIconDownload');
   safe(initCursor, 'initCursor');
   safe(initLogoDownload, 'initLogoDownload');
+  safe(initAnimScale, 'initAnimScale');
 });
 
 /* Typography desktop/mobile tabs (sticky bar: see .type-tabs in style.css) */
@@ -710,6 +738,7 @@ document.addEventListener('click', (e) => {
   tabs.forEach(t => { t.classList.toggle('is-active', t === tab); t.setAttribute('aria-selected', t === tab ? 'true' : 'false'); });
   const section = tab.closest('.doc-block');
   section.querySelectorAll('.type-tabpane').forEach(p => { p.hidden = p.id !== tab.dataset.tab; });
+  if (section.closest('#view-animations')) syncAnimationFrames(true);
   // Switched while scrolled into the section: show the new pane from its first style.
   const pane = document.getElementById(tab.dataset.tab);
   if (wasStuck && pane) {

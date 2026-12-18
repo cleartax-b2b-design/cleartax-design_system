@@ -62,12 +62,13 @@
         <a href="#components" data-route="components">Components<span class="wip wip--sm">WIP</span></a>
       </div>
     </div>
-    <div class="nav-sec" data-routes="icons illustrations pattern">
+    <div class="nav-sec" data-routes="icons illustrations pattern animations">
       <button class="nav-group" aria-expanded="true" aria-controls="navsec-brand-expression"><span>Brand expression</span><svg class="chev" viewBox="0 0 12 12" aria-hidden="true"><path d="M3 4.5 6 7.5 9 4.5" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"/></svg></button>
       <div class="nav-items" id="navsec-brand-expression">
         <a href="#icons" data-route="icons">Icons<span class="wip wip--sm">WIP</span></a>
         <a href="#illustrations" data-route="illustrations">Illustrations<span class="wip wip--sm">WIP</span></a>
         <a href="#pattern" data-route="pattern">Pattern<span class="wip wip--sm">WIP</span></a>
+        <a href="#animations" data-route="animations">Animations</a>
         <span class="nav-soon" aria-disabled="true">Photography<span class="soon">Upcoming</span></span>
         <span class="nav-soon" aria-disabled="true">Expression<span class="soon">Upcoming</span></span>
       </div>
@@ -116,6 +117,7 @@
           <a class="topic-card" href="#icons" data-route="icons"><span class="topic-card-title">Icons<span class="wip wip--sm">WIP</span></span><span class="topic-card-note">The 66-icon library plus the nine guidelines, construction metrics, and best practices behind it.</span></a>
           <a class="topic-card" href="#illustrations" data-route="illustrations"><span class="topic-card-title">Illustrations<span class="wip wip--sm">WIP</span></span><span class="topic-card-note">Live illustrations, each with an editable Elements SVG.</span></a>
           <a class="topic-card" href="#pattern" data-route="pattern"><span class="topic-card-title">Pattern<span class="wip wip--sm">WIP</span></span><span class="topic-card-note">Fifty line-art patterns drawn in fine strokes.</span></a>
+          <a class="topic-card" href="#animations" data-route="animations"><span class="topic-card-title">Animations</span><span class="topic-card-note">Looping product animations for Max ITC, Clarity AI and Accounts payable.</span></a>
           <a class="topic-card" href="#components" data-route="components"><span class="topic-card-title">Components<span class="wip wip--sm">WIP</span></span><span class="topic-card-note">Buttons, badges, breadcrumbs, fields, alerts, and cards, rendered live.</span></a>
           <a class="topic-card" href="#tokens" data-route="tokens"><span class="topic-card-title">Design tokens</span><span class="topic-card-note">526 tokens as CSS, SCSS, JS, and JSON, the values behind everything here.</span></a>
           <a class="topic-card" href="#motion" data-route="motion"><span class="topic-card-title">Motion</span><span class="topic-card-note">The exact durations and easings this site's own transitions run on.</span></a>
@@ -1513,6 +1515,245 @@
       <p class="block-note">Flux Lime dots at the top cooling to blue grey below, arranged on orbital paths with a single indigo accent.</p>
       <p class="pat-why"><b>Why this one.</b> The only pattern carrying the whole arc in a single frame. Scattered marks find orbital paths, so connection is visibly forming rather than already finished, and the Flux Lime cooling into blue grey gives that movement somewhere to travel. The single indigo dot marks the centre the paths resolve to.</p>
       <figure class="pat-fig"><img src="assets/img/patterns/pattern-04.jpg" alt="Style 1 pattern applied behind a hero headline" loading="lazy"><a class="logo-dl pat-dl" href="assets/downloads/patterns/cleartax-pattern-style-4.png" download aria-label="Download the Style 4 pattern">Download pattern<span aria-hidden="true">&darr;</span></a></figure>
+    </section>
+  </article>
+
+  <!-- ---------- ANIMATIONS ---------- -->
+  <article class="view" id="view-animations" hidden>
+      <nav class="crumb" aria-label="Breadcrumb"><span>Brand expression</span><span>Animations</span></nav>
+    <header class="doc-head">
+      <h1>Animations</h1>
+      <p class="doc-lead">Product animations built with GSAP and CSS. Each one loops, scales to its container and holds still for people who prefer reduced motion.</p>
+      <a class="btn btn--primary" href="assets/downloads/cleartax-animations.zip" download>Download all animations<span aria-hidden="true">&darr;</span></a>
+    </header>
+
+    <!-- source: Design system/Animations/Max ITC/Animations/GSAP/v3 -->
+    <section class="doc-block" id="anim-max-itc">
+      <h2>Max ITC</h2>
+      <p class="block-note">Six animations, 16:9, built on GSAP 3.12.5 with CustomEase. Open plays one full screen; Download gives the standalone HTML file.</p>
+      <div class="anim-grid">
+        <figure class="anim-card">
+          <div class="anim-frame"><iframe data-src="assets/animations/max-itc/embed/00-maximize-your-itc-claim.html" title="Maximize your ITC claim animation" loading="lazy" tabindex="-1"></iframe></div>
+          <figcaption class="anim-cap">
+            <span class="anim-name">Maximize your ITC claim<small>16:9 · 13s loop</small></span>
+            <span class="anim-actions"><a href="assets/animations/max-itc/00-maximize-your-itc-claim.html" target="_blank" rel="noopener">Open<span aria-hidden="true">&nearr;</span></a><a href="assets/animations/max-itc/00-maximize-your-itc-claim.html" download="00 Maximize your ITC claim - GSAP.html">Download<span aria-hidden="true">&darr;</span></a></span>
+          </figcaption>
+        </figure>
+        <figure class="anim-card">
+          <div class="anim-frame"><iframe data-src="assets/animations/max-itc/embed/01-auto-manage-vendor-payments.html" title="Auto-manage vendor payments animation" loading="lazy" tabindex="-1"></iframe></div>
+          <figcaption class="anim-cap">
+            <span class="anim-name">Auto-manage vendor payments<small>16:9 · 8s loop</small></span>
+            <span class="anim-actions"><a href="assets/animations/max-itc/01-auto-manage-vendor-payments.html" target="_blank" rel="noopener">Open<span aria-hidden="true">&nearr;</span></a><a href="assets/animations/max-itc/01-auto-manage-vendor-payments.html" download="01 Auto-manage vendor payments - GSAP.html">Download<span aria-hidden="true">&darr;</span></a></span>
+          </figcaption>
+        </figure>
+        <figure class="anim-card">
+          <div class="anim-frame"><iframe data-src="assets/animations/max-itc/embed/02-instant-updates-with-2-way-erp-flow.html" title="Instant updates with 2-way ERP flow animation" loading="lazy" tabindex="-1"></iframe></div>
+          <figcaption class="anim-cap">
+            <span class="anim-name">Instant updates with 2-way ERP flow<small>16:9 · 8s loop</small></span>
+            <span class="anim-actions"><a href="assets/animations/max-itc/02-instant-updates-with-2-way-erp-flow.html" target="_blank" rel="noopener">Open<span aria-hidden="true">&nearr;</span></a><a href="assets/animations/max-itc/02-instant-updates-with-2-way-erp-flow.html" download="02 Instant updates with 2-way ERP flow - GSAP.html">Download<span aria-hidden="true">&darr;</span></a></span>
+          </figcaption>
+        </figure>
+        <figure class="anim-card">
+          <div class="anim-frame"><iframe data-src="assets/animations/max-itc/embed/03-automate-vendor-communication.html" title="Automate vendor communication animation" loading="lazy" tabindex="-1"></iframe></div>
+          <figcaption class="anim-cap">
+            <span class="anim-name">Automate vendor communication<small>16:9 · 8s loop</small></span>
+            <span class="anim-actions"><a href="assets/animations/max-itc/03-automate-vendor-communication.html" target="_blank" rel="noopener">Open<span aria-hidden="true">&nearr;</span></a><a href="assets/animations/max-itc/03-automate-vendor-communication.html" download="03 Automate vendor communication - GSAP.html">Download<span aria-hidden="true">&darr;</span></a></span>
+          </figcaption>
+        </figure>
+        <figure class="anim-card">
+          <div class="anim-frame"><iframe data-src="assets/animations/max-itc/embed/04-define-or-modify-user-actions.html" title="Define or modify user actions animation" loading="lazy" tabindex="-1"></iframe></div>
+          <figcaption class="anim-cap">
+            <span class="anim-name">Define or modify user actions<small>16:9 · 8s loop</small></span>
+            <span class="anim-actions"><a href="assets/animations/max-itc/04-define-or-modify-user-actions.html" target="_blank" rel="noopener">Open<span aria-hidden="true">&nearr;</span></a><a href="assets/animations/max-itc/04-define-or-modify-user-actions.html" download="04 Define or modify user actions - GSAP.html">Download<span aria-hidden="true">&darr;</span></a></span>
+          </figcaption>
+        </figure>
+        <figure class="anim-card">
+          <div class="anim-frame"><iframe data-src="assets/animations/max-itc/embed/05-configurable-pan-level-matching.html" title="Configurable PAN-level Matching animation" loading="lazy" tabindex="-1"></iframe></div>
+          <figcaption class="anim-cap">
+            <span class="anim-name">Configurable PAN-level Matching<small>16:9 · 8s loop</small></span>
+            <span class="anim-actions"><a href="assets/animations/max-itc/05-configurable-pan-level-matching.html" target="_blank" rel="noopener">Open<span aria-hidden="true">&nearr;</span></a><a href="assets/animations/max-itc/05-configurable-pan-level-matching.html" download="05 Configurable PAN-level Matching - GSAP.html">Download<span aria-hidden="true">&darr;</span></a></span>
+          </figcaption>
+        </figure>
+      </div>
+    </section>
+    <!-- source: Design system/Animations/Clarity AI -->
+    <section class="doc-block" id="anim-clarity-ai">
+      <h2>Clarity AI</h2>
+      <p class="block-note">Six animations, 16:9, built on GSAP 3.12.5 with CustomEase. Open plays one full screen; Download gives the standalone HTML file.</p>
+      <div class="anim-grid">
+        <figure class="anim-card">
+          <div class="anim-frame"><iframe data-src="assets/animations/clarity-ai/embed/01-auto-manage-vendor-payments.html" title="Auto-manage vendor payments animation" loading="lazy" tabindex="-1"></iframe></div>
+          <figcaption class="anim-cap">
+            <span class="anim-name">Auto-manage vendor payments<small>16:9 · 7s loop</small></span>
+            <span class="anim-actions"><a href="assets/animations/clarity-ai/01-auto-manage-vendor-payments.html" target="_blank" rel="noopener">Open<span aria-hidden="true">&nearr;</span></a><a href="assets/animations/clarity-ai/01-auto-manage-vendor-payments.html" download="01 Auto-manage vendor payments - GSAP.html">Download<span aria-hidden="true">&darr;</span></a></span>
+          </figcaption>
+        </figure>
+        <figure class="anim-card">
+          <div class="anim-frame"><iframe data-src="assets/animations/clarity-ai/embed/02-instant-updates-with-2-way-erp-flow.html" title="Instant updates with 2-way ERP flow animation" loading="lazy" tabindex="-1"></iframe></div>
+          <figcaption class="anim-cap">
+            <span class="anim-name">Instant updates with 2-way ERP flow<small>16:9 · 7s loop</small></span>
+            <span class="anim-actions"><a href="assets/animations/clarity-ai/02-instant-updates-with-2-way-erp-flow.html" target="_blank" rel="noopener">Open<span aria-hidden="true">&nearr;</span></a><a href="assets/animations/clarity-ai/02-instant-updates-with-2-way-erp-flow.html" download="02 Instant updates with 2-way ERP flow - GSAP.html">Download<span aria-hidden="true">&darr;</span></a></span>
+          </figcaption>
+        </figure>
+        <figure class="anim-card">
+          <div class="anim-frame"><iframe data-src="assets/animations/clarity-ai/embed/03-automate-vendor-communication.html" title="Automate vendor communication animation" loading="lazy" tabindex="-1"></iframe></div>
+          <figcaption class="anim-cap">
+            <span class="anim-name">Automate vendor communication<small>16:9 · 9s loop</small></span>
+            <span class="anim-actions"><a href="assets/animations/clarity-ai/03-automate-vendor-communication.html" target="_blank" rel="noopener">Open<span aria-hidden="true">&nearr;</span></a><a href="assets/animations/clarity-ai/03-automate-vendor-communication.html" download="03 Automate vendor communication - GSAP.html">Download<span aria-hidden="true">&darr;</span></a></span>
+          </figcaption>
+        </figure>
+        <figure class="anim-card">
+          <div class="anim-frame"><iframe data-src="assets/animations/clarity-ai/embed/04-define-or-modify-user-actions.html" title="Define or modify user actions animation" loading="lazy" tabindex="-1"></iframe></div>
+          <figcaption class="anim-cap">
+            <span class="anim-name">Define or modify user actions<small>16:9 · 7s loop</small></span>
+            <span class="anim-actions"><a href="assets/animations/clarity-ai/04-define-or-modify-user-actions.html" target="_blank" rel="noopener">Open<span aria-hidden="true">&nearr;</span></a><a href="assets/animations/clarity-ai/04-define-or-modify-user-actions.html" download="04 Define or modify user actions - GSAP.html">Download<span aria-hidden="true">&darr;</span></a></span>
+          </figcaption>
+        </figure>
+        <figure class="anim-card">
+          <div class="anim-frame"><iframe data-src="assets/animations/clarity-ai/embed/05-configurable-pan-level-matching.html" title="Configurable PAN-level Matching animation" loading="lazy" tabindex="-1"></iframe></div>
+          <figcaption class="anim-cap">
+            <span class="anim-name">Configurable PAN-level Matching<small>16:9 · 7s loop</small></span>
+            <span class="anim-actions"><a href="assets/animations/clarity-ai/05-configurable-pan-level-matching.html" target="_blank" rel="noopener">Open<span aria-hidden="true">&nearr;</span></a><a href="assets/animations/clarity-ai/05-configurable-pan-level-matching.html" download="05 Configurable PAN-level Matching - GSAP.html">Download<span aria-hidden="true">&darr;</span></a></span>
+          </figcaption>
+        </figure>
+        <figure class="anim-card">
+          <div class="anim-frame"><iframe data-src="assets/animations/clarity-ai/embed/06-maximize-your-itc-claim.html" title="Maximize your ITC claim animation" loading="lazy" tabindex="-1"></iframe></div>
+          <figcaption class="anim-cap">
+            <span class="anim-name">Maximize your ITC claim<small>16:9 · 7s loop</small></span>
+            <span class="anim-actions"><a href="assets/animations/clarity-ai/06-maximize-your-itc-claim.html" target="_blank" rel="noopener">Open<span aria-hidden="true">&nearr;</span></a><a href="assets/animations/clarity-ai/06-maximize-your-itc-claim.html" download="06 Maximize your ITC claim - GSAP.html">Download<span aria-hidden="true">&darr;</span></a></span>
+          </figcaption>
+        </figure>
+      </div>
+    </section>
+    <!-- source: Design system/Animations/Accounts payable/Output (Desktop + Mobile; videos not included) -->
+    <section class="doc-block" id="anim-accounts-payable">
+      <h2>Accounts payable</h2>
+<div class="type-tabs" role="tablist" aria-label="Accounts payable">
+<span class="type-tabs-title" aria-hidden="true">Accounts payable</span>
+<button class="type-tab is-active" role="tab" aria-selected="true" data-tab="ap-desktop">Desktop</button>
+<button class="type-tab" role="tab" aria-selected="false" data-tab="ap-mobile">Mobile</button>
+</div>
+<div id="ap-desktop" class="type-tabpane">
+      <p class="block-note">Eight animations, 16:9, built with CSS keyframes. Open plays one full screen; Download gives the standalone HTML file.</p>
+      <div class="anim-grid">
+        <figure class="anim-card">
+          <div class="anim-frame"><iframe data-src="assets/animations/accounts-payable/desktop/embed/answering-auditors.html" title="Answering auditors animation" loading="lazy" tabindex="-1"></iframe></div>
+          <figcaption class="anim-cap">
+            <span class="anim-name">Answering auditors<small>16:9 · 8s loop</small></span>
+            <span class="anim-actions"><a href="assets/animations/accounts-payable/desktop/answering-auditors.html" target="_blank" rel="noopener">Open<span aria-hidden="true">&nearr;</span></a><a href="assets/animations/accounts-payable/desktop/answering-auditors.html" download="Clarity AI answering auditors animation.html">Download<span aria-hidden="true">&darr;</span></a></span>
+          </figcaption>
+        </figure>
+        <figure class="anim-card">
+          <div class="anim-frame"><iframe data-src="assets/animations/accounts-payable/desktop/embed/ap-chasing-people.html" title="AP chasing people animation" loading="lazy" tabindex="-1"></iframe></div>
+          <figcaption class="anim-cap">
+            <span class="anim-name">AP chasing people<small>16:9 · 8s loop</small></span>
+            <span class="anim-actions"><a href="assets/animations/accounts-payable/desktop/ap-chasing-people.html" target="_blank" rel="noopener">Open<span aria-hidden="true">&nearr;</span></a><a href="assets/animations/accounts-payable/desktop/ap-chasing-people.html" download="Clarity AI AP chasing people animation.html">Download<span aria-hidden="true">&darr;</span></a></span>
+          </figcaption>
+        </figure>
+        <figure class="anim-card">
+          <div class="anim-frame"><iframe data-src="assets/animations/accounts-payable/desktop/embed/ap-data-corrections.html" title="AP data corrections animation" loading="lazy" tabindex="-1"></iframe></div>
+          <figcaption class="anim-cap">
+            <span class="anim-name">AP data corrections<small>16:9 · 8s loop</small></span>
+            <span class="anim-actions"><a href="assets/animations/accounts-payable/desktop/ap-data-corrections.html" target="_blank" rel="noopener">Open<span aria-hidden="true">&nearr;</span></a><a href="assets/animations/accounts-payable/desktop/ap-data-corrections.html" download="Clarity AI AP data corrections animation.html">Download<span aria-hidden="true">&darr;</span></a></span>
+          </figcaption>
+        </figure>
+        <figure class="anim-card">
+          <div class="anim-frame"><iframe data-src="assets/animations/accounts-payable/desktop/embed/ap-duplicates.html" title="AP duplicates animation" loading="lazy" tabindex="-1"></iframe></div>
+          <figcaption class="anim-cap">
+            <span class="anim-name">AP duplicates<small>16:9 · 8s loop</small></span>
+            <span class="anim-actions"><a href="assets/animations/accounts-payable/desktop/ap-duplicates.html" target="_blank" rel="noopener">Open<span aria-hidden="true">&nearr;</span></a><a href="assets/animations/accounts-payable/desktop/ap-duplicates.html" download="Clarity AI AP duplicates animation.html">Download<span aria-hidden="true">&darr;</span></a></span>
+          </figcaption>
+        </figure>
+        <figure class="anim-card">
+          <div class="anim-frame"><iframe data-src="assets/animations/accounts-payable/desktop/embed/insights.html" title="Insights animation" loading="lazy" tabindex="-1"></iframe></div>
+          <figcaption class="anim-cap">
+            <span class="anim-name">Insights<small>16:9 · 8s loop</small></span>
+            <span class="anim-actions"><a href="assets/animations/accounts-payable/desktop/insights.html" target="_blank" rel="noopener">Open<span aria-hidden="true">&nearr;</span></a><a href="assets/animations/accounts-payable/desktop/insights.html" download="Clarity AI insights animation.html">Download<span aria-hidden="true">&darr;</span></a></span>
+          </figcaption>
+        </figure>
+        <figure class="anim-card">
+          <div class="anim-frame"><iframe data-src="assets/animations/accounts-payable/desktop/embed/ap-missing-invoice.html" title="AP missing invoice animation" loading="lazy" tabindex="-1"></iframe></div>
+          <figcaption class="anim-cap">
+            <span class="anim-name">AP missing invoice<small>16:9 · 8s loop</small></span>
+            <span class="anim-actions"><a href="assets/animations/accounts-payable/desktop/ap-missing-invoice.html" target="_blank" rel="noopener">Open<span aria-hidden="true">&nearr;</span></a><a href="assets/animations/accounts-payable/desktop/ap-missing-invoice.html" download="Clarity AI AP missing invoice animation.html">Download<span aria-hidden="true">&darr;</span></a></span>
+          </figcaption>
+        </figure>
+        <figure class="anim-card">
+          <div class="anim-frame"><iframe data-src="assets/animations/accounts-payable/desktop/embed/payment-controls.html" title="Payment controls animation" loading="lazy" tabindex="-1"></iframe></div>
+          <figcaption class="anim-cap">
+            <span class="anim-name">Payment controls<small>16:9 · 8s loop</small></span>
+            <span class="anim-actions"><a href="assets/animations/accounts-payable/desktop/payment-controls.html" target="_blank" rel="noopener">Open<span aria-hidden="true">&nearr;</span></a><a href="assets/animations/accounts-payable/desktop/payment-controls.html" download="Clarity AI payment controls animation.html">Download<span aria-hidden="true">&darr;</span></a></span>
+          </figcaption>
+        </figure>
+        <figure class="anim-card">
+          <div class="anim-frame"><iframe data-src="assets/animations/accounts-payable/desktop/embed/ap-reconciles.html" title="AP reconciles animation" loading="lazy" tabindex="-1"></iframe></div>
+          <figcaption class="anim-cap">
+            <span class="anim-name">AP reconciles<small>16:9 · 8s loop</small></span>
+            <span class="anim-actions"><a href="assets/animations/accounts-payable/desktop/ap-reconciles.html" target="_blank" rel="noopener">Open<span aria-hidden="true">&nearr;</span></a><a href="assets/animations/accounts-payable/desktop/ap-reconciles.html" download="Clarity AI AP reconciles animation.html">Download<span aria-hidden="true">&darr;</span></a></span>
+          </figcaption>
+        </figure>
+      </div>
+</div><div id="ap-mobile" class="type-tabpane" hidden>
+      <p class="block-note">The same eight animations as mobile cards, laid out for screens up to 767px wide.</p>
+      <div class="anim-grid">
+        <figure class="anim-card">
+          <div class="anim-frame anim-frame--fixed" data-w="576" data-h="324"><iframe data-src="assets/animations/accounts-payable/mobile/embed/answering-auditors.html" title="Answering auditors animation (mobile card)" loading="lazy" tabindex="-1"></iframe></div>
+          <figcaption class="anim-cap">
+            <span class="anim-name">Answering auditors<small>16:9 · 8s loop</small></span>
+            <span class="anim-actions"><a href="assets/animations/accounts-payable/mobile/answering-auditors.html" target="_blank" rel="noopener">Open<span aria-hidden="true">&nearr;</span></a><a href="assets/animations/accounts-payable/mobile/answering-auditors.html" download="Clarity AI answering auditors animation - mobile card.html">Download<span aria-hidden="true">&darr;</span></a></span>
+          </figcaption>
+        </figure>
+        <figure class="anim-card">
+          <div class="anim-frame anim-frame--fixed" data-w="576" data-h="324"><iframe data-src="assets/animations/accounts-payable/mobile/embed/ap-chasing-people.html" title="AP chasing people animation (mobile card)" loading="lazy" tabindex="-1"></iframe></div>
+          <figcaption class="anim-cap">
+            <span class="anim-name">AP chasing people<small>16:9 · 8s loop</small></span>
+            <span class="anim-actions"><a href="assets/animations/accounts-payable/mobile/ap-chasing-people.html" target="_blank" rel="noopener">Open<span aria-hidden="true">&nearr;</span></a><a href="assets/animations/accounts-payable/mobile/ap-chasing-people.html" download="Clarity AI AP chasing people animation - mobile card.html">Download<span aria-hidden="true">&darr;</span></a></span>
+          </figcaption>
+        </figure>
+        <figure class="anim-card">
+          <div class="anim-frame anim-frame--fixed" data-w="576" data-h="324"><iframe data-src="assets/animations/accounts-payable/mobile/embed/ap-data-corrections.html" title="AP data corrections animation (mobile card)" loading="lazy" tabindex="-1"></iframe></div>
+          <figcaption class="anim-cap">
+            <span class="anim-name">AP data corrections<small>16:9 · 8s loop</small></span>
+            <span class="anim-actions"><a href="assets/animations/accounts-payable/mobile/ap-data-corrections.html" target="_blank" rel="noopener">Open<span aria-hidden="true">&nearr;</span></a><a href="assets/animations/accounts-payable/mobile/ap-data-corrections.html" download="Clarity AI AP data corrections animation - mobile card.html">Download<span aria-hidden="true">&darr;</span></a></span>
+          </figcaption>
+        </figure>
+        <figure class="anim-card">
+          <div class="anim-frame anim-frame--fixed" data-w="576" data-h="324"><iframe data-src="assets/animations/accounts-payable/mobile/embed/ap-duplicates.html" title="AP duplicates animation (mobile card)" loading="lazy" tabindex="-1"></iframe></div>
+          <figcaption class="anim-cap">
+            <span class="anim-name">AP duplicates<small>16:9 · 8s loop</small></span>
+            <span class="anim-actions"><a href="assets/animations/accounts-payable/mobile/ap-duplicates.html" target="_blank" rel="noopener">Open<span aria-hidden="true">&nearr;</span></a><a href="assets/animations/accounts-payable/mobile/ap-duplicates.html" download="Clarity AI AP duplicates animation - mobile card.html">Download<span aria-hidden="true">&darr;</span></a></span>
+          </figcaption>
+        </figure>
+        <figure class="anim-card">
+          <div class="anim-frame anim-frame--fixed" data-w="576" data-h="324"><iframe data-src="assets/animations/accounts-payable/mobile/embed/insights.html" title="Insights animation (mobile card)" loading="lazy" tabindex="-1"></iframe></div>
+          <figcaption class="anim-cap">
+            <span class="anim-name">Insights<small>16:9 · 8s loop</small></span>
+            <span class="anim-actions"><a href="assets/animations/accounts-payable/mobile/insights.html" target="_blank" rel="noopener">Open<span aria-hidden="true">&nearr;</span></a><a href="assets/animations/accounts-payable/mobile/insights.html" download="Clarity AI insights animation - mobile card.html">Download<span aria-hidden="true">&darr;</span></a></span>
+          </figcaption>
+        </figure>
+        <figure class="anim-card">
+          <div class="anim-frame anim-frame--fixed" data-w="576" data-h="324"><iframe data-src="assets/animations/accounts-payable/mobile/embed/ap-missing-invoice.html" title="AP missing invoice animation (mobile card)" loading="lazy" tabindex="-1"></iframe></div>
+          <figcaption class="anim-cap">
+            <span class="anim-name">AP missing invoice<small>16:9 · 8s loop</small></span>
+            <span class="anim-actions"><a href="assets/animations/accounts-payable/mobile/ap-missing-invoice.html" target="_blank" rel="noopener">Open<span aria-hidden="true">&nearr;</span></a><a href="assets/animations/accounts-payable/mobile/ap-missing-invoice.html" download="Clarity AI AP missing invoice animation - mobile card.html">Download<span aria-hidden="true">&darr;</span></a></span>
+          </figcaption>
+        </figure>
+        <figure class="anim-card">
+          <div class="anim-frame anim-frame--fixed" data-w="576" data-h="324"><iframe data-src="assets/animations/accounts-payable/mobile/embed/payment-controls.html" title="Payment controls animation (mobile card)" loading="lazy" tabindex="-1"></iframe></div>
+          <figcaption class="anim-cap">
+            <span class="anim-name">Payment controls<small>16:9 · 8s loop</small></span>
+            <span class="anim-actions"><a href="assets/animations/accounts-payable/mobile/payment-controls.html" target="_blank" rel="noopener">Open<span aria-hidden="true">&nearr;</span></a><a href="assets/animations/accounts-payable/mobile/payment-controls.html" download="Clarity AI payment controls animation - mobile card.html">Download<span aria-hidden="true">&darr;</span></a></span>
+          </figcaption>
+        </figure>
+        <figure class="anim-card">
+          <div class="anim-frame anim-frame--fixed" data-w="576" data-h="324"><iframe data-src="assets/animations/accounts-payable/mobile/embed/ap-reconciles.html" title="AP reconciles animation (mobile card)" loading="lazy" tabindex="-1"></iframe></div>
+          <figcaption class="anim-cap">
+            <span class="anim-name">AP reconciles<small>16:9 · 8s loop</small></span>
+            <span class="anim-actions"><a href="assets/animations/accounts-payable/mobile/ap-reconciles.html" target="_blank" rel="noopener">Open<span aria-hidden="true">&nearr;</span></a><a href="assets/animations/accounts-payable/mobile/ap-reconciles.html" download="Clarity AI AP reconciles animation - mobile card.html">Download<span aria-hidden="true">&darr;</span></a></span>
+          </figcaption>
+        </figure>
+      </div>
+</div>
     </section>
   </article>
 
